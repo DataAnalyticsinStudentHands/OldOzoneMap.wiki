@@ -18,9 +18,12 @@ Those scripts are located in `\usr\share\php\ozonemaps\php-helpers` and are doin
  
 [ParamContourCacheHelper.php] (https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/ParamContourCacheHelper.php) and [ParamQueryManager](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/ParamQueryManager.php) are used in similar manner as the versions of the scripts only handling ozone.
 
-### 2. Java code
+### 2. Java source code
 
+The Java source code contains the algorithms for the grid point interpolation as well as the contour generation. 
 
+### 3. Tomcat JAR files
+For historical reasons we keep the all the jar files that have been placed inside the Java Bridge
 
 ## Description of the algorithm
 
