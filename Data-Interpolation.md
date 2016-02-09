@@ -22,9 +22,9 @@ Those scripts are located in `\usr\share\php\ozonemaps\php-helpers` and are doin
 
 The Java source code contains the algorithms for the grid point interpolation as well as the contour generation. 
 
-[LatLngDriver.java](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/Java_src/src/LatLngDriver.java) is the driver code that gets invoked from PHP layer using the PHP Java Bridge. This code instantiates all the necessary classes and does the interpolation calculations using wind speed and direction.
+[LatLngDriver.java](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/Java_src/src/LatLngDriver.java) is the driver code that gets invoked from PHP layer using the PHP Java Bridge. This code instantiates all the necessary classes. 
 
-[Gas.java](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/Java_src/src/Gas.java) handles the ozone data (loading etc.)
+[Gas.java](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/Java_src/src/Gas.java) handles the ozone data (loading etc.) and does the interpolation calculations using wind speed and direction.
 
 [Wind.java](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/Java_src/src/Wind.java) handles the wind data (loading etc.)
 
@@ -39,7 +39,11 @@ For historical reasons we keep all the jar files that have been placed inside th
 
 ## Description of the algorithm as run by [calculateGrid.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Consumption/home_ibhworker/calculategrid.php)
 
-The process involves two major steps. First we calculate grid points and then derive contour lines from those grid points. The grid points are stored in the database in a table `interpolation_step01_'year'` as well as files in JSONP format in a folder `/home/ibhworker/mnt/gridData`. The contour lines are only saved as files in `/home/ibhworker/mnt/generatedcontour`. The contour line files are used by the Drupal module in the web site as well as the mobile Apps.
+The process involves two major steps. First we calculate grid points and then derive contour lines from those grid points. 
+
+The grid points are stored in the database in a table `interpolation_step01_'year'` as well as files in JSONP format in a folder `/home/ibhworker/mnt/gridData`. 
+
+The contour lines are only saved as files in `/home/ibhworker/mnt/generatedcontour`and are the input used by the Drupal module in the web site as well as the mobile Apps to draw the ozone map.
 
 ### 1. Calculate Grid Points
 
