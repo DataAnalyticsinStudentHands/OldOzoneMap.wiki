@@ -1,7 +1,9 @@
 The workflow that drives the processes for data consumption is a as follows:
 
-1. Data from TCEQ is pushed every 15 minutes and ends up in (/home/TCEQ/uploads). A user `tceq` has been setup to allow for the data to flow in.
-2. A cron job for user `ibhworker` processes that data 2 minutes later 
+### 1. Data pushed from TCEQ
+Data from TCEQ is pushed every 15 minutes and ends up in (/home/TCEQ/uploads). A user `tceq` has been setup to allow for the data to flow in.
+### 2. Processing files into DB
+A cron job for user `ibhworker` processes that data 2 minutes later 
 
    `3,18,33,48 * * * * perl /home/ibhworker/processTCEQuploads.pl`
 
