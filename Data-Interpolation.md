@@ -12,7 +12,7 @@ Those scripts are located in `\usr\share\php\ozonemaps\php-helpers` and are doin
 
 [ContourCacheHelper.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/ContourCacheHelper.php) contains functions for saving/retrieving grid and contour data files.
 
-[DiscreteBandHelper.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/DiscreteBandHelper.php) handles the labels for the discrete band schema currently used for displaying ozone information. The band schemas as setup in [bandconfig.inc](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/bandconfig.inc).
+[DiscreteBandHelper.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/DiscreteBandHelper.php) handles the labels for the discrete band schema currently used for displaying ozone information. The band schemas are setup in [bandconfig.inc](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/bandconfig.inc).
 
 [ResponseHelper.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/ResponseHelper.php) handles the creation of data used for the web interface as described in the [API]. It makes use of the [BSplineHelper.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/BSplineHelper.php) script which calculates the B-splines.
  
