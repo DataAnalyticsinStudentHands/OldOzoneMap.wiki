@@ -22,8 +22,22 @@ Those scripts are located in `\usr\share\php\ozonemaps\php-helpers` and are doin
 
 The Java source code contains the algorithms for the grid point interpolation as well as the contour generation. 
 
+[LatLngDriver.java](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/Java_src/src/LatLngDriver.java) is the driver code that gets invoked from PHP layer using the PHP Java Bridge. This code instantiates all the necessary classes and does the interpolation calculations.
+
+[Gas.java](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/Java_src/src/Gas.java) handles the ozone value interpolation using wind speed and direction.
+
+[Wind.java](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/Java_src/src/Wind.java) handles the wind data (loading etc.)
+
+[DataScanner.java](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/Java_src/src/DataScanner.java) is a helper class for reading the input data.
+
+[LatLongInterpolation.java](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/Java_src/src/LatLongInterpolation.java) used to be the main function when run outside the Java Bridge.
+
+
+
+The Java source needs to be compiled and packaged into a jar file. The final jar file has to be moved into the Java Bridge as described in [_note.txt](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/Java_src/src/_note.txt).
+
 ### 3. Tomcat JAR files
-For historical reasons we keep the all the jar files that have been placed inside the Java Bridge
+For historical reasons we keep all the jar files that have been placed inside the Java Bridge even though only [latlong_testing.jar]() is currently used.
 
 ## Description of the algorithm
 
