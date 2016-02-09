@@ -1,7 +1,35 @@
-The Data Interpolation involves the following two major steps:
+The Data Interpolation is controlled through the [calculateGrid.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Consumption/home_ibhworker/calculategrid.php) script. The process is run by a mixture of php and Java code and therefore requires the usage of [Java Bridge](http://php-java-bridge.sourceforge.net/doc/index.php). The Java Bridge code runs via Tomcat and is installed as a war file in `/var/lib/tomcat6/webapps/`. There are a couple of php helper scripts involved.
 
-1. Calculate Grid
+## Description of the Code
+
+### 1. PHP helper scripts
+
+Those scripts are located in `\usr\share\php\ozonemaps\php-helpers` and are doing the following:
+
+[QueryManager.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/QueryManager.php) manages essential queries for accessing the database. Since most of the queries to the database require similar tasks (e.g. looking through tables that span across calendar year, get data between particular time etc), keeping them at one place makes them manageable. This script uses [db.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/db.php) which handles the connection to the database.
+
+[GridConfig.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/GridConfig.php) is used to setup the edges of the area that is covered by the grid as well as the grid points. We are using a step size of 0.01 for latitude and longitude.
+
+[ContourCacheHelper.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/ContourCacheHelper.php) contains functions for saving/retrieving grid and contour data files.
+
+[DiscreteBandHelper.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/DiscreteBandHelper.php) handles the labels for the discrete band schema currently used for displaying ozone information.
+
+[ResponseHelper.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/ResponseHelper.php) handles the creation of data used for the web interface as described in the [API]. It makes use of the [BSplineHelper.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/BSplineHelper.php) script which calculates the B-splines.
+ 
+[ParamContourCacheHelper.php] (https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/ParamContourCacheHelper.php) and [ParamQueryManager](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/ParamQueryManager.php) are used in similar manner as the versions of the scripts only handling ozone.
+
+### 2. Java code
 
 
-2. Calculate Contours (calculateGrid.php writes files and updates database)
+
+## Description of the algorithm
+
+The process involves two major steps. First we calculate grid points and then derive contour lines from those grid points.
+
+### 1. Calculate Grid Points
+
+
+### 2. Calculate Contours 
+
+(calculateGrid.php writes files and updates database)
       ii - calculateParamGrid - for parameters beyond ozone (should be basis for expansion; currently only updates database)
