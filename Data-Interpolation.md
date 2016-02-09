@@ -22,9 +22,9 @@ Those scripts are located in `\usr\share\php\ozonemaps\php-helpers` and are doin
 
 The Java source code contains the algorithms for the grid point interpolation as well as the contour generation. 
 
-[LatLngDriver.java](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/Java_src/src/LatLngDriver.java) is the driver code that gets invoked from PHP layer using the PHP Java Bridge. This code instantiates all the necessary classes and does the interpolation calculations.
+[LatLngDriver.java](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/Java_src/src/LatLngDriver.java) is the driver code that gets invoked from PHP layer using the PHP Java Bridge. This code instantiates all the necessary classes and does the interpolation calculations using wind speed and direction.
 
-[Gas.java](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/Java_src/src/Gas.java) handles the ozone value interpolation using wind speed and direction.
+[Gas.java](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/Java_src/src/Gas.java) handles the ozone data (loading etc.)
 
 [Wind.java](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/Java_src/src/Wind.java) handles the wind data (loading etc.)
 
