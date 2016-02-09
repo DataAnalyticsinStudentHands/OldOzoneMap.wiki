@@ -16,7 +16,7 @@ Those scripts are located in `\usr\share\php\ozonemaps\php-helpers` and are doin
 
 [ResponseHelper.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/ResponseHelper.php) handles the creation of data used for the web interface as described in the [API]. It makes use of the [BSplineHelper.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/BSplineHelper.php) script which calculates the B-splines.
  
-[ParamContourCacheHelper.php] (https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/ParamContourCacheHelper.php) and [ParamQueryManager](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/ParamQueryManager.php) are used in similar manner as the versions of the scripts only handling ozone.
+[ParamContourCacheHelper.php] (https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/ParamContourCacheHelper.php) and [ParamQueryManager](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/usr_share_php/ozonemaps/php-helpers/ParamQueryManager.php) are used by [calculateparamgrid.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Consumption/home_ibhworker/calculateparamgrid.php) in a similar manner as the versions of the scripts only handling ozone.
 
 ### 2. Java source code
 
@@ -32,21 +32,16 @@ The Java source code contains the algorithms for the grid point interpolation as
 
 [LatLongInterpolation.java](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/Java_src/src/LatLongInterpolation.java) used to be the main function when run outside the Java Bridge.
 
-
-
 The Java source needs to be compiled and packaged into a jar file. The final jar file has to be moved into the Java Bridge as described in [_note.txt](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/Java_src/src/_note.txt).
 
 ### 3. Tomcat JAR files
 For historical reasons we keep all the jar files that have been placed inside the Java Bridge into the folder `/var/lib/tomcat6/webapps/JavaBridgeTemplate621/WEB-INF/lib/` even though only [latlong_testing.jar]() is currently used.
 
-## Description of the algorithm
+## Description of the algorithm as run by [calculateGrid.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Consumption/home_ibhworker/calculategrid.php)
 
-The process involves two major steps. First we calculate grid points and then derive contour lines from those grid points.
+The process involves two major steps. First we calculate grid points and then derive contour lines from those grid points. The grid points are stored in the database in a table `interpolation_step01_'year'` as well as files in JSONP format in a folder `/home/ibhworker/mnt/gridData`. The contour lines are only saved as files in `/home/ibhworker/mnt/generatedcontour`. The contour line files are used by the Drupal module in the web site as well as the mobile Apps.
 
 ### 1. Calculate Grid Points
 
 
 ### 2. Calculate Contours 
-
-(calculateGrid.php writes files and updates database)
-      ii - calculateParamGrid - for parameters beyond ozone (should be basis for expansion; currently only updates database)
