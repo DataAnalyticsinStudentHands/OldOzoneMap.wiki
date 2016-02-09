@@ -21,6 +21,6 @@ _Notes:_
    * Create output folders in gridData & generatedContours
    * update [processRedraws.pl](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Consumption/home_ibhworker/processRedraws.pl)
 
-2. Step 4 above [processRedraws.pl](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Consumption/home_ibhworker/processRedraws.pl) also calls [calculateparamgrid.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Consumption/home_ibhworker/calculateparamgrid.php). This was meant to be the basis for extension to process parameters beyond ozone (it currently only populates to a table in the database).
+2. Step 4 above [processRedraws.pl](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Consumption/home_ibhworker/processRedraws.pl) also calls [calculateparamgrid.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Consumption/home_ibhworker/calculateparamgrid.php). This was meant to be the basis for extension to process parameters beyond ozone (it currently only populates nox grid points to a table in the database).
 
 3. Before the TCEQ was pushing data to us, we used to pull. The scripts for processing the pulled data can be found in [here](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/tree/master/Data%20Consumption/historic_TCEQ_pull).
