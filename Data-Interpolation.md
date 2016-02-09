@@ -37,7 +37,7 @@ The Java source code contains the algorithms for the grid point interpolation as
 The Java source needs to be compiled and packaged into a jar file. The final jar file has to be moved into the Java Bridge as described in [_note.txt](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Interpolation/Java_src/src/_note.txt).
 
 ### 3. Tomcat JAR files
-For historical reasons we keep all the jar files that have been placed inside the Java Bridge even though only [latlong_testing.jar]() is currently used.
+For historical reasons we keep all the jar files that have been placed inside the Java Bridge into the folder `/var/lib/tomcat6/webapps/JavaBridgeTemplate621/WEB-INF/lib/` even though only [latlong_testing.jar]() is currently used.
 
 ## Description of the algorithm
 
