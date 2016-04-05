@@ -26,3 +26,5 @@ _Notes:_
 3. The script [processRedraws_all_timeout.pl](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Consumption/home_ibhworker/processRedraws_all_timeout.pl) was created to try out using a timeout to prevent hanging php process. It was not used in the end.
 
 4. Before the TCEQ was pushing data to us, we used to pull. The scripts for processing the pulled data can be found in the [historic_TCEQ_pull](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/tree/master/Data%20Consumption/historic_TCEQ_pull) folder.
+
+5. There are a couple of additional scripts that had been created over time to run temporary tasks or tests. They can be found in the [temporary_scripts](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/tree/master/Data%20Consumption/tempory_scripts) folder.
