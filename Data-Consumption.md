@@ -23,4 +23,6 @@ _Notes:_
 
 2. Step 4 above [processRedraws.pl](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Consumption/home_ibhworker/processRedraws.pl) also calls [calculateparamgrid.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Consumption/home_ibhworker/calculateparamgrid.php). This was meant to be the basis for extension to process parameters beyond ozone (it currently only populates nox grid points to a table in the database).
 
-3. Before the TCEQ was pushing data to us, we used to pull. The scripts for processing the pulled data can be found in [here](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/tree/master/Data%20Consumption/historic_TCEQ_pull).
+3. The script [processRedraws_all_timeout.pl](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Consumption/home_ibhworker/processRedraws_all_timeout.pl) was created to try out using a timeout to prevent hanging php process. It was not used in the end.
+
+4. Before the TCEQ was pushing data to us, we used to pull. The scripts for processing the pulled data can be found in [here](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/tree/master/Data%20Consumption/historic_TCEQ_pull).
