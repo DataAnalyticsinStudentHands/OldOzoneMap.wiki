@@ -18,7 +18,7 @@ www.texascleanairnetwork.org points to 54.213.117.196 via Nameserver settings.
 
 www.texascleanairnetwork.com is forwarded to http://texascleanairnetwork.org
 
-We used to have service from [MaxCDN](https://www.maxcdn.com/) where we had created a Pull Zone and got a subdomain provided by MaxCDN. This pull zone pulled from 54.213.117.196 (see [OldOzoneMap/Screen Shot 2016-08-13 at 8.53.08 AM.png](original settings) in a screenshot)
+We used to have service from [MaxCDN](https://www.maxcdn.com/) where we had created a Pull Zone and got a subdomain provided by MaxCDN. This pull zone pulled from 54.213.117.196 (see [https://raw.githubusercontent.com/DataAnalyticsinStudentHands/OldOzoneMap/master/Screen%20Shot%202016-08-13%20at%208.53.08%20AM.png](original settings) in a screenshot)
 
 `> nslookup houstoncan.airalliancehoust.netdna-cdn.com`
 `Server:		8.8.8.8`
