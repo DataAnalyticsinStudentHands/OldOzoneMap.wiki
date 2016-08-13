@@ -21,7 +21,7 @@ www.texascleanairnetwork.com is forwarded to http://texascleanairnetwork.org
 We used to have service from [MaxCDN](https://www.maxcdn.com/) where we had created a Pull Zone and got a subdomain provided by MaxCDN. This pull zone pulled from 54.213.117.196 
 
 Settings:
-[images/maxCDN.png]
+[[images/maxCDN.png]]
 
 `> nslookup houstoncan.airalliancehoust.netdna-cdn.com`
 `Server:		8.8.8.8`
