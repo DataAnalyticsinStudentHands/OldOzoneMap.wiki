@@ -1,3 +1,5 @@
+The imported data is interpolated onto grid points that are 1km apart and covers a square area of 140 x 170 km (greater Houston Metropolitan area).
+
 The Data Interpolation is controlled through the [calculateGrid.php](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/blob/master/Data%20Consumption/home_ibhworker/calculategrid.php) script. The process is run by a mixture of php and Java code and therefore requires the usage of [Java Bridge](http://php-java-bridge.sourceforge.net/doc/index.php). The Java Bridge code runs via Tomcat and is installed as a war file in `/var/lib/tomcat6/webapps/`. There are a couple of php helper scripts involved.
 
 ## Description of the Code
