@@ -4,9 +4,9 @@
 * [Data Interpolation](https://github.com/DataAnalyticsinStudentHands/OldOzoneMap/wiki/Data-Interpolation) (generate grid, contour, updating tables for viewers)
 * Web (ozone viewer API, tools  and Drupal)
 
-### Notes: Web hosting
+### Notes: Web hosting (retired)
 
-[GoDaddy](https://sso.godaddy.com/) is used for Domain Management.
+[GoDaddy](https://sso.godaddy.com/) used for Domain Management.
 
 www.houstoncleanairnetwork.com points to 173.201.243.1 via a DNS Zone file.
 
